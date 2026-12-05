@@ -1,17 +1,17 @@
 {
   "login": "MuhammadAbuBakar69",
   "name": "Muhammad Abu-Bakar",
-  "contributions": 1027,
-  "current_streak": 2,
+  "contributions": 1037,
+  "current_streak": 3,
   "longest_streak": 31,
-  "repos": 73,
+  "repos": 74,
   "stars": 4,
   "followers": 0,
   "languages": {
+    "HTML": 11,
     "TypeScript": 8,
     "JavaScript": 41,
     "Python": 4,
-    "HTML": 10,
     "CSS": 4
   },
   "top_repos": [
@@ -44,23 +44,23 @@
       "url": "https://github.com/MuhammadAbuBakar69/Festivity"
     },
     {
+      "name": "Mika-Paris",
+      "description": "Cosmetic",
+      "language": "HTML",
+      "stars": 0,
+      "url": "https://github.com/MuhammadAbuBakar69/Mika-Paris"
+    },
+    {
       "name": "Nexora-AI",
       "description": "Nexora is an AI API management and usage tracking platform that enables businesses and developers to manage AI models, distribute API access, allocate token credits, monitor consumption, and control usage through centralized customer and admin dashboards.",
       "language": "TypeScript",
       "stars": 0,
       "url": "https://github.com/MuhammadAbuBakar69/Nexora-AI"
-    },
-    {
-      "name": "flowmind-ai",
-      "description": "Build Intelligent Workflows. Automate Everything. Visual AI workflow automation and autonomous agent platform (n8n / Zapier / Make class) built on Base44.",
-      "language": "JavaScript",
-      "stars": 0,
-      "url": "https://github.com/MuhammadAbuBakar69/flowmind-ai"
     }
   ],
-  "active_days": 266,
-  "total_days": 370,
-  "avg_active": 3.8609022556390977,
+  "active_days": 267,
+  "total_days": 371,
+  "avg_active": 3.8838951310861423,
   "best_day": {
     "count": 190,
     "label": "Aug 11"
@@ -124,19 +124,19 @@
     {
       "label": "D",
       "year": 2026,
-      "count": 12
+      "count": 22
     }
   ],
   "current_start": "2026-12-03",
-  "current_end": "2026-12-04",
+  "current_end": "2026-12-05",
   "longest_start": "2026-04-26",
   "longest_end": "2026-05-26",
-  "built": "2026-12-04",
+  "built": "2026-12-05",
   "work": {
     "merged_prs": 13,
     "issues": 31,
     "followers": 0,
-    "commits_year": 884,
+    "commits_year": 893,
     "prs_year": 15,
     "reviews_year": 0
   },
