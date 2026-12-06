@@ -2,17 +2,17 @@
   "login": "MuhammadAbuBakar69",
   "name": "Muhammad Abu-Bakar",
   "contributions": 1037,
-  "current_streak": 3,
+  "current_streak": 4,
   "longest_streak": 31,
   "repos": 74,
   "stars": 4,
   "followers": 0,
   "languages": {
-    "HTML": 11,
+    "CSS": 5,
     "TypeScript": 8,
     "JavaScript": 41,
     "Python": 4,
-    "CSS": 4
+    "HTML": 10
   },
   "top_repos": [
     {
@@ -46,7 +46,7 @@
     {
       "name": "Mika-Paris",
       "description": "Cosmetic",
-      "language": "HTML",
+      "language": "CSS",
       "stars": 0,
       "url": "https://github.com/MuhammadAbuBakar69/Mika-Paris"
     },
@@ -58,9 +58,9 @@
       "url": "https://github.com/MuhammadAbuBakar69/Nexora-AI"
     }
   ],
-  "active_days": 267,
-  "total_days": 371,
-  "avg_active": 3.8838951310861423,
+  "active_days": 264,
+  "total_days": 365,
+  "avg_active": 3.928030303030303,
   "best_day": {
     "count": 190,
     "label": "Aug 11"
@@ -124,19 +124,19 @@
     {
       "label": "D",
       "year": 2026,
-      "count": 22
+      "count": 27
     }
   ],
   "current_start": "2026-12-03",
-  "current_end": "2026-12-05",
+  "current_end": "2026-12-06",
   "longest_start": "2026-04-26",
   "longest_end": "2026-05-26",
-  "built": "2026-12-05",
+  "built": "2026-12-06",
   "work": {
     "merged_prs": 13,
     "issues": 31,
     "followers": 0,
-    "commits_year": 893,
+    "commits_year": 898,
     "prs_year": 15,
     "reviews_year": 0
   },
