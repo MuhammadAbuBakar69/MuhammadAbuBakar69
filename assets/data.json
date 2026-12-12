@@ -1,16 +1,16 @@
 {
   "login": "MuhammadAbuBakar69",
   "name": "Muhammad Abu-Bakar",
-  "contributions": 1053,
-  "current_streak": 1,
+  "contributions": 1058,
+  "current_streak": 2,
   "longest_streak": 31,
-  "repos": 74,
+  "repos": 75,
   "stars": 4,
   "followers": 0,
   "languages": {
+    "JavaScript": 42,
     "CSS": 5,
     "TypeScript": 8,
-    "JavaScript": 41,
     "Python": 4,
     "HTML": 10
   },
@@ -44,23 +44,23 @@
       "url": "https://github.com/MuhammadAbuBakar69/Festivity"
     },
     {
+      "name": "eden-dashboard",
+      "description": "For Analaytist",
+      "language": "JavaScript",
+      "stars": 0,
+      "url": "https://github.com/MuhammadAbuBakar69/eden-dashboard"
+    },
+    {
       "name": "Mika-Paris",
       "description": "Cosmetic",
       "language": "CSS",
       "stars": 0,
       "url": "https://github.com/MuhammadAbuBakar69/Mika-Paris"
-    },
-    {
-      "name": "Nexora-AI",
-      "description": "Nexora is an AI API management and usage tracking platform that enables businesses and developers to manage AI models, distribute API access, allocate token credits, monitor consumption, and control usage through centralized customer and admin dashboards.",
-      "language": "TypeScript",
-      "stars": 0,
-      "url": "https://github.com/MuhammadAbuBakar69/Nexora-AI"
     }
   ],
-  "active_days": 268,
-  "total_days": 370,
-  "avg_active": 3.9291044776119404,
+  "active_days": 269,
+  "total_days": 371,
+  "avg_active": 3.933085501858736,
   "best_day": {
     "count": 190,
     "label": "Aug 11"
@@ -124,19 +124,19 @@
     {
       "label": "D",
       "year": 2026,
-      "count": 43
+      "count": 48
     }
   ],
   "current_start": "2026-12-11",
-  "current_end": "2026-12-11",
+  "current_end": "2026-12-12",
   "longest_start": "2026-04-26",
   "longest_end": "2026-05-26",
-  "built": "2026-12-11",
+  "built": "2026-12-12",
   "work": {
     "merged_prs": 13,
     "issues": 31,
     "followers": 0,
-    "commits_year": 910,
+    "commits_year": 914,
     "prs_year": 15,
     "reviews_year": 0
   },
