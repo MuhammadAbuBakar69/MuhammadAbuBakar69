@@ -1,14 +1,14 @@
 {
   "login": "MuhammadAbuBakar69",
   "name": "Muhammad Abu-Bakar",
-  "contributions": 1052,
-  "current_streak": 0,
+  "contributions": 1066,
+  "current_streak": 1,
   "longest_streak": 31,
-  "repos": 75,
+  "repos": 76,
   "stars": 4,
   "followers": 0,
   "languages": {
-    "JavaScript": 42,
+    "JavaScript": 43,
     "CSS": 5,
     "TypeScript": 8,
     "Python": 4,
@@ -44,23 +44,23 @@
       "url": "https://github.com/MuhammadAbuBakar69/Festivity"
     },
     {
+      "name": "kai",
+      "description": "KAI \u2014 Personal AI Desktop Agent. Voice-controlled Windows/macOS assistant powered by Google Gemini (MIT, derived from Jiwa/Opensky).",
+      "language": "JavaScript",
+      "stars": 0,
+      "url": "https://github.com/MuhammadAbuBakar69/kai"
+    },
+    {
       "name": "eden-dashboard",
       "description": "For Analaytist",
       "language": "JavaScript",
       "stars": 0,
       "url": "https://github.com/MuhammadAbuBakar69/eden-dashboard"
-    },
-    {
-      "name": "Mika-Paris",
-      "description": "Cosmetic",
-      "language": "CSS",
-      "stars": 0,
-      "url": "https://github.com/MuhammadAbuBakar69/Mika-Paris"
     }
   ],
-  "active_days": 262,
-  "total_days": 366,
-  "avg_active": 4.015267175572519,
+  "active_days": 263,
+  "total_days": 367,
+  "avg_active": 4.053231939163498,
   "best_day": {
     "count": 190,
     "label": "Aug 11"
@@ -124,19 +124,19 @@
     {
       "label": "D",
       "year": 2026,
-      "count": 71
+      "count": 85
     }
   ],
-  "current_start": null,
-  "current_end": null,
+  "current_start": "2026-12-21",
+  "current_end": "2026-12-21",
   "longest_start": "2026-04-26",
   "longest_end": "2026-05-26",
-  "built": "2026-12-21",
+  "built": "2026-12-22",
   "work": {
     "merged_prs": 13,
     "issues": 31,
     "followers": 0,
-    "commits_year": 908,
+    "commits_year": 921,
     "prs_year": 15,
     "reviews_year": 0
   },

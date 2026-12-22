@@ -60,8 +60,8 @@ Kept, not shown: the terminal-era panels. Uncomment to bring any of them back.
 | **[booking-system](https://github.com/MuhammadAbuBakar69/booking-system)** | Booking system with calendar and availability | JavaScript | 1 |
 | **[github-analyzer](https://github.com/MuhammadAbuBakar69/github-analyzer)** | GitHub profile analyzer with stats via GitHub API | JavaScript | 1 |
 | **[Festivity](https://github.com/MuhammadAbuBakar69/Festivity)** | Awwward Winning Website | CSS | 1 |
+| **[kai](https://github.com/MuhammadAbuBakar69/kai)** | KAI — Personal AI Desktop Agent. Voice-controlled Windows/macOS assistant powered by Go... | JavaScript | 0 |
 | **[eden-dashboard](https://github.com/MuhammadAbuBakar69/eden-dashboard)** | For Analaytist | JavaScript | 0 |
-| **[Mika-Paris](https://github.com/MuhammadAbuBakar69/Mika-Paris)** | Cosmetic | CSS | 0 |
 
 <!-- featured:end -->
 
