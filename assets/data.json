@@ -59,7 +59,7 @@
     }
   ],
   "active_days": 264,
-  "total_days": 369,
+  "total_days": 370,
   "avg_active": 4.045454545454546,
   "best_day": {
     "count": 190,
@@ -131,7 +131,7 @@
   "current_end": null,
   "longest_start": "2026-04-26",
   "longest_end": "2026-05-26",
-  "built": "2026-12-24",
+  "built": "2026-12-25",
   "work": {
     "merged_prs": 13,
     "issues": 31,
